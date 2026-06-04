@@ -613,6 +613,60 @@ footer span {
   .day-row { grid-template-columns: 90px 1fr; }
   .month-header { padding: 20px; }
 }
+
+/* WHY BOX */
+.why-box {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 14px;
+  padding: 32px;
+  margin-top: 24px;
+}
+.why-box h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+.why-box > p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+.why-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.why-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.why-step-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.why-step-text {
+  font-size: 13px;
+  color: rgba(255,255,255,0.62);
+  line-height: 1.65;
+}
+.why-step-text strong {
+  color: #fff;
+  font-weight: 700;
+}
 </style>
 </head>
 <body>
@@ -623,6 +677,56 @@ footer span {
   <h1>GAV <span>Uniformes</span><br>2026</h1>
   <p>Estrategia de contenido basada en investigación del cliente ideal. Junio a julio, con proyección a septiembre.</p>
 </div>
+
+<!-- DIAGNÓSTICO / CONTEXTO -->
+<section class="section" style="background: var(--dark); border-bottom: 1px solid rgba(255,255,255,0.07);">
+  <div class="container">
+    <div class="section-label">De dónde partimos</div>
+    <h2 style="color: #ffffff; margin-bottom: 8px;">Por qué vamos a hacer todo esto</h2>
+    <p class="section-intro" style="color: rgba(255,255,255,0.55);">Antes del calendario, antes de los contenidos, antes de cualquier publicación: hay que entender la situación real y por qué el orden de lo que vamos a hacer importa tanto como el contenido en sí.</p>
+
+    <div class="pillars" style="margin-bottom: 0;">
+      <div class="pillar-card" style="background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.1);">
+        <div class="pillar-num">01</div>
+        <h3 style="color: #ffffff;">La situación actual</h3>
+        <p style="color: rgba(255,255,255,0.55);">El perfil de GAV Uniformes tiene actividad y clientes reales detrás, pero la presencia digital no lo refleja todavía. Las publicaciones no tienen un hilo conductor visual, el mensaje no habla directamente del cliente ideal y quien llega por primera vez no tiene claro si GAV es la opción correcta para su empresa.</p>
+      </div>
+      <div class="pillar-card" style="background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.1);">
+        <div class="pillar-num">02</div>
+        <h3 style="color: #ffffff;">El coste invisible</h3>
+        <p style="color: rgba(255,255,255,0.55);">Cada semana, responsables de empresas en Paraguay buscan proveedores de uniformes en Instagram. Llegan al perfil, no encuentran lo que necesitan para confiar, y siguen buscando. No porque GAV no sea la mejor opción, sino porque el perfil todavía no lo demuestra con claridad.</p>
+      </div>
+      <div class="pillar-card" style="background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.1);">
+        <div class="pillar-num">03</div>
+        <h3 style="color: #ffffff;">La oportunidad real</h3>
+        <p style="color: rgba(255,255,255,0.55);">GAV tiene lo que más cuesta conseguir: clientes reales, trabajo verificable, producto con sustancia. La materia prima está. Lo que vamos a construir es el sistema que convierte esa materia prima en confianza visible, y esa confianza en consultas directas de WhatsApp.</p>
+      </div>
+    </div>
+
+    <div class="why-box">
+      <h3>Por qué empezamos limpiando, no publicando</h3>
+      <p>Publicar contenido nuevo sobre una base visual inconsistente no funciona. El contenido nuevo bueno y el contenido anterior que no representa la marca se anulan entre sí. Hay que asentar primero la identidad para que cada publicación siguiente refuerce el mensaje en lugar de diluirlo.</p>
+      <div class="why-steps">
+        <div class="why-step">
+          <div class="why-step-num">1</div>
+          <div class="why-step-text"><strong>Auditoría y depuración del feed.</strong> Se archivan las publicaciones que no representan el nuevo estilo. El perfil queda limpio y preparado para recibir contenido de calidad.</div>
+        </div>
+        <div class="why-step">
+          <div class="why-step-num">2</div>
+          <div class="why-step-text"><strong>Definición de identidad visual.</strong> Paleta de color, tipografía, estilo fotográfico y tono. Todo el contenido futuro habla el mismo idioma visual desde el primer día.</div>
+        </div>
+        <div class="why-step">
+          <div class="why-step-num">3</div>
+          <div class="why-step-text"><strong>Configuración de Highlights.</strong> Las 4 categorías fijas que actúan como menú para cualquier visita fría. Sin esto, el perfil no convierte aunque el contenido sea bueno.</div>
+        </div>
+        <div class="why-step">
+          <div class="why-step-num">4</div>
+          <div class="why-step-text"><strong>Publicación estratégica.</strong> Con la base consolidada, cada post que sube amplifica el mensaje en lugar de dispersarlo. El perfil empieza a trabajar solo.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- OBJETIVO + PILARES -->
 <section class="section">
